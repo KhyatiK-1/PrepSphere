@@ -1,0 +1,53 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.env/
+.env.*
+
+# Environment variables
+.env
+.env.local
+
+# Flask stuff
+instance/
+.webassets-cache
+
+# Logs
+*.log
+
+# SQLite database (if you add one later)
+*.db
+*.sqlite3
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# PyCharm
+.idea/
+*.iml
+
+# Build / distribution
+build/
+dist/
+*.egg-info/
+
+# Testing
+.coverage
+.tox/
+.nox/
+pytest_cache/
+
+# Misc
+*.bak
+*.tmp

@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PrepSphere</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<script>
+function showLoading() {
+    document.getElementById("loading").style.display = "block";
+}
+
+// FIX 19: Hide the loading spinner when the page finishes loading
+// Was: spinner appeared on click but was never hidden after page reload
+window.addEventListener("load", function () {
+    document.getElementById("loading").style.display = "none";
+});
+</script>
+
+<body>
+
+<div class="app-container">
+
+    <!-- LEFT PANEL -->
+    <div class="left-panel">
+
+        <h1>PrepSphere</h1>
+        <p class="subtitle">AI Learning Assistant</p>
+
+        <form method="POST" id="aiForm">
+
+            <textarea name="user_input" placeholder="What do you want to learn?" required></textarea>
+
+            <input type="number" name="days" min="1" placeholder="Days (for study plan)">
+
+            <button type="submit" name="action" value="ask" onclick="showLoading()">
+                Ask AI
+            </button>
+
+            <button type="submit" name="action" value="plan" onclick="showLoading()">
+                Generate Study Plan
+            </button>
+
+            <a href="/dashboard">
+                <button type="button">
+                    Go to Dashboard
+                </button>
+            </a>
+
+        </form>
+
+        <div id="loading" class="loading-box" style="display:none;">
+            PrepSphere is thinking...
+        </div>
+
+    </div>
+
+    <!-- RIGHT PANEL -->
+    <div class="right-panel">
+
+        <h2>Output</h2>
+
+        {% if response %}
+        <div class="output-box">
+            {{ response | safe }}
+        </div>
+        {% else %}
+        <p class="placeholder">Your AI response will appear here...</p>
+        {% endif %}
+
+    </div>
+
+</div>
+
+</body>
+</html>

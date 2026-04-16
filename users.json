@@ -1,0 +1,40 @@
+{
+    "Samruddhi": {
+        "password": "scrypt:32768:8:1$SSFCwwUbmjg74Ri7$a65ad1515afb7b9f8253ffbe2e98dd0363600c189b8e5b07e5365ee2bb717c9a356bca6b55e85b8b5caa4b8cfba4eddde184d6a25e17075944619f02b8f40d3a",
+        "topics": {
+            "java ": {
+                "plan": [
+                    {
+                        "day": 1,
+                        "topic": "Introduction to Java and Setting Up the Environment",
+                        "task": "Install Java Development Kit, set up the code editor or IDE, and write the first Java program to print Hello World"
+                    },
+                    {
+                        "day": 2,
+                        "topic": "Java Syntax and Data Types",
+                        "task": "Learn and practice declaring variables, data types, operators, and basic control structures such as if-else statements"
+                    },
+                    {
+                        "day": 3,
+                        "topic": "Functions and Methods in Java",
+                        "task": "Understand and practice defining and calling methods, method overloading, and method overriding"
+                    },
+                    {
+                        "day": 4,
+                        "topic": "Object-Oriented Programming Concepts in Java",
+                        "task": "Learn about classes, objects, inheritance, polymorphism, encapsulation, and abstraction, and practice creating simple Java classes"
+                    },
+                    {
+                        "day": 5,
+                        "topic": "Arrays and Collections in Java",
+                        "task": "Learn about one-dimensional and multi-dimensional arrays, lists, sets, and maps, and practice using them to solve problems"
+                    }
+                ],
+                "progress": {
+                    "1": true
+                }
+            }
+        },
+        "progress": {}
+    }
+}

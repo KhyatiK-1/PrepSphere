@@ -1,0 +1,322 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: linear-gradient(to right, #EED0F2, #CEB3F2, #B6D6F2);
+    color: #333;
+}
+
+/* Container */
+.container {
+    max-width: 700px;
+    margin: 60px auto;
+    background: #ffffffcc;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+h1 {
+    text-align: center;
+    color: #7a5fcf;
+}
+
+/* Inputs */
+textarea, input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    border: 1px solid #C9BDF2;
+    font-size: 14px;
+}
+
+/* Buttons */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: #CEB3F2;
+    color: #333;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #B6D6F2;
+}
+
+/* Summary card */
+.summary {
+    background: linear-gradient(135deg, #CEB3F2, #B6D6F2);
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    border-left: 5px solid #7a5fcf;
+    font-size: 15px;
+    color: #2d2d2d;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* RIGHT PANEL OUTPUT ALIGNMENT FIX */
+.response,
+.output-box {
+    text-align: left;
+    white-space: pre-wrap;
+}
+
+/* AI response box */
+
+.response {
+    margin-top: 5px;
+    background: #f9f7ff;
+    padding: 10px;
+    border-radius: 5px;
+   /* border-left: 5px solid #C9EBF2;*/
+
+    line-height: 1.2;
+}
+
+/* AI formatting */
+.response b {
+    color: #7a5fcf;
+    display: block;
+    margin-top: 5px;
+    margin-bottom: 5px;
+    text-align: left;       /* can remove */
+}
+
+/* Study plan cards */
+.study-day {
+    background: #ffffff;
+    border-left: 10px solid #7a5fcf;
+    padding: 10px 10px; /*15 , 20*/
+    margin-bottom: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+    text-align: left;
+    display: block;
+}
+
+/* SAAS LAYOUT */
+.app-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT PANEL */
+.left-panel {
+    width: 35%;
+    padding: 30px;
+    background: #f3efff;
+    display: flex;
+    flex-direction: column;
+}
+
+/* RIGHT PANEL */
+.right-panel {
+    width: 65%;
+    padding: 20px;
+    background: white;
+    /*overflow-y: auto;*/
+    text-align: left;   /* IMPORTANT FIX */
+}
+
+.right-panel h2 {
+    color: #7a5fcf;
+    text-align: left; /* can be removed */
+    }
+
+/* OUTPUT BOX */
+.output-box {
+    background: #f9f7ff;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #7a5fcf;
+    white-space: pre-wrap;
+    text-align: left;
+}
+
+/* PLACEHOLDER */
+.placeholder {
+    color: #aaa;
+    margin-top: 10px;
+}
+/* LOADING */
+.loading-box {
+    margin-top: 20px;
+    padding: 15px;
+    background: #f3efff;
+    border-left: 5px solid #7a5fcf;
+    border-radius: 10px;
+    color: #7a5fcf;
+    font-weight: bold;
+    animation: pulse 1s infinite;
+}
+
+@keyframes pulse {
+    20% { opacity: 0.6; }
+    50% { opacity: 1; }
+    100% { opacity: 0.6; }
+}
+
+/*latest*/
+.output-box {
+    max-height: 80vh;
+    overflow-y: auto;
+}
+
+.study-day {
+    transition: 0.2s;
+}
+
+.study-day:hover {
+    transform: scale(1.02);
+}
+
+.dashboard-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 30px;
+}
+
+.goal-box {
+    background: #f3efff;
+    padding: 15px;
+    border-left: 5px solid #7a5fcf;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.done {
+    color: green;
+    font-weight: bold;
+}
+
+.pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.small-btn {
+    padding: 6px 12px;
+    font-size: 12px;
+    background: #7a5fcf;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+/* Topic Cards */
+.topic-card {
+    margin-bottom: 20px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+/* Header */
+.topic-header {
+    background: #7a5fcf;
+    color: white;
+    padding: 15px;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+/* Hidden content */
+.topic-content {
+    display: none;
+    padding: 15px;
+    background: #f9f7ff;
+}
+/* ================= AUTH PAGES (LOGIN + REGISTER) ================= */
+
+.auth-container {
+    display: flex;
+    height: 100vh;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.subtitle {
+    color: #666;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.auth-box {
+    background: #ffffffcc;
+    padding: 30px;
+    border-radius: 15px;
+    width: 320px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+    text-align: center;
+    backdrop-filter: blur(10px);
+}
+
+.auth-box h2 {
+    margin-bottom: 20px;
+    color: #7a5fcf;
+}
+
+.auth-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    border: 1px solid #C9BDF2;
+    font-size: 14px;
+}
+
+.auth-box button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: #CEB3F2;
+    color: #333;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.auth-box button:hover {
+    background: #B6D6F2;
+}
+
+.error {
+    color: red;
+    margin-top: 10px;
+    font-size: 14px;
+}
+
+.switch {
+    margin-top: 15px;
+    font-size: 14px;
+}
+
+.switch a {
+    color: #7a5fcf;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* Delete button */
+.delete-btn {
+    float: right;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    color: red;
+}
