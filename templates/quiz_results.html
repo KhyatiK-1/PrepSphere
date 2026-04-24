@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz Results - PrepSphere</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <style>
+        .results-container { max-width: 780px; margin: 0 auto; padding: 30px 20px; }
+        .score-card { border-radius: 16px; padding: 32px 28px; margin-bottom: 28px; text-align: center; color: white; }
+        .score-card.great  { background: linear-gradient(135deg, #27ae60, #1e8449); }
+        .score-card.good   { background: linear-gradient(135deg, #7a5fcf, #5e44b0); }
+        .score-card.ok     { background: linear-gradient(135deg, #e67e22, #ca6f1e); }
+        .score-card.low    { background: linear-gradient(135deg, #c0392b, #a93226); }
+        .score-card h2     { color: white; font-size: 20px; margin: 0 0 6px 0; text-align: center; }
+        .score-big         { font-size: 56px; font-weight: 800; line-height: 1; margin: 12px 0 4px; }
+        .score-label       { font-size: 15px; opacity: 0.9; }
+        .score-feedback    { margin-top: 12px; font-size: 15px; opacity: 0.92; }
+        .summary-pills     { display: flex; gap: 12px; margin-bottom: 24px; flex-wrap: wrap; }
+        .pill              { border-radius: 30px; padding: 8px 20px; font-size: 14px; font-weight: 600; }
+        .pill.correct      { background: #eafaf1; color: #1e8449; border: 1.5px solid #a9dfbf; }
+        .pill.incorrect    { background: #fdf3f2; color: #c0392b; border: 1.5px solid #f1948a; }
+        .pill.pct          { background: #f3efff; color: #7a5fcf;  border: 1.5px solid #c3b1e1; }
+        .result-card       { background: white; border-radius: 12px; padding: 20px 22px; margin-bottom: 14px; box-shadow: 0 2px 10px rgba(0,0,0,0.06); border-left: 5px solid #ccc; }
+        .result-card.correct   { border-left-color: #27ae60; }
+        .result-card.incorrect { border-left-color: #e74c3c; }
+        .result-badge          { display: inline-block; font-size: 11px; font-weight: 700; padding: 3px 10px; border-radius: 20px; margin-bottom: 10px; text-transform: uppercase; letter-spacing: 0.05em; }
+        .badge-correct         { background: #eafaf1; color: #1e8449; }
+        .badge-incorrect       { background: #fdf3f2; color: #c0392b; }
+        .result-question       { font-size: 15px; font-weight: 600; color: #222; margin-bottom: 14px; line-height: 1.5; }
+        .options-grid          { display: flex; flex-direction: column; gap: 6px; margin-bottom: 12px; }
+        .opt-row               { display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 7px; font-size: 13px; border: 1px solid transparent; }
+        .opt-row.opt-correct   { background: #eafaf1; border-color: #a9dfbf; color: #1e8449; font-weight: 600; }
+        .opt-row.opt-wrong     { background: #fdf3f2; border-color: #f1948a; color: #c0392b; font-weight: 600; }
+        .opt-row.opt-neutral   { background: #f9f7ff; color: #555; }
+        .opt-key               { font-weight: 700; min-width: 20px; }
+        .opt-icon              { margin-left: auto; font-size: 15px; }
+        .explanation-box       { background: #f0f4ff; border-left: 3px solid #4a90d9; border-radius: 6px; padding: 9px 13px; font-size: 13px; color: #2c5f8a; line-height: 1.5; }
+        .action-bar            { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+        .btn-primary           { background: #7a5fcf; color: white; border: none; border-radius: 9px; padding: 12px 28px; font-size: 15px; font-weight: 600; cursor: pointer; text-decoration: none; display: inline-block; width: auto; transition: 0.2s; }
+        .btn-primary:hover     { background: #5e44b0; }
+        .btn-outline           { background: transparent; color: #7a5fcf; border: 1.5px solid #7a5fcf; border-radius: 9px; padding: 11px 24px; font-size: 14px; cursor: pointer; text-decoration: none; display: inline-block; width: auto; transition: 0.2s; }
+        .btn-outline:hover     { background: #f3efff; }
+        .section-title         { font-size: 16px; font-weight: 700; color: #444; margin: 24px 0 12px; }
+    </style>
+</head>
+<body>
+<div class="results-container">
+
+    {% set pct = ((data.score / data.total) * 100) | round | int %}
+    {% if pct >= 80 %}
+        {% set card_class = "great" %} {% set emoji = "🎉" %}
+        {% set feedback = "Excellent work! You have a strong grasp of today's material." %}
+    {% elif pct >= 60 %}
+        {% set card_class = "good" %}  {% set emoji = "👍" %}
+        {% set feedback = "Good effort! Review the incorrect answers below to solidify your understanding." %}
+    {% elif pct >= 40 %}
+        {% set card_class = "ok" %}    {% set emoji = "📖" %}
+        {% set feedback = "Keep going! Re-read today's topic and retake the quiz to improve." %}
+    {% else %}
+        {% set card_class = "low" %}   {% set emoji = "💪" %}
+        {% set feedback = "Don't give up! Go back to today's material and try again." %}
+    {% endif %}
+
+    <div class="score-card {{ card_class }}">
+        <h2>{{ emoji }} Day {{ data.day }} Quiz Results</h2>
+        <p style="opacity:0.85; margin:0 0 4px; color:white">{{ data.day_topic }}</p>
+        <div class="score-big">{{ data.score }}/{{ data.total }}</div>
+        <div class="score-label">{{ pct }}% correct</div>
+        <div class="score-feedback">{{ feedback }}</div>
+    </div>
+
+    <div class="summary-pills">
+        <span class="pill correct">✅ {{ data.score }} Correct</span>
+        <span class="pill incorrect">❌ {{ data.total - data.score }} Incorrect</span>
+        <span class="pill pct">📊 {{ pct }}% Score</span>
+    </div>
+
+    <!-- Incorrect first for review -->
+    {% set incorrect_items = data.results | selectattr('is_correct', 'equalto', false) | list %}
+    {% if incorrect_items %}
+    <div class="section-title">❌ Review — Questions You Got Wrong</div>
+    {% for r in incorrect_items %}
+    <div class="result-card incorrect">
+        <span class="result-badge badge-incorrect">✗ Incorrect</span>
+        <div class="result-question">{{ loop.index }}. {{ r.question }}</div>
+        <div class="options-grid">
+            {% for key, val in r.options.items() %}
+                {% if key == r.correct and key == r.user_answer %}
+                    <div class="opt-row opt-correct"><span class="opt-key">{{ key }}.</span><span>{{ val }}</span><span class="opt-icon">✅</span></div>
+                {% elif key == r.correct %}
+                    <div class="opt-row opt-correct"><span class="opt-key">{{ key }}.</span><span>{{ val }} <em style="font-size:12px">(correct answer)</em></span><span class="opt-icon">✅</span></div>
+                {% elif key == r.user_answer %}
+                    <div class="opt-row opt-wrong"><span class="opt-key">{{ key }}.</span><span>{{ val }} <em style="font-size:12px">(your answer)</em></span><span class="opt-icon">❌</span></div>
+                {% else %}
+                    <div class="opt-row opt-neutral"><span class="opt-key">{{ key }}.</span><span>{{ val }}</span></div>
+                {% endif %}
+            {% endfor %}
+        </div>
+        {% if r.explanation %}
+        <div class="explanation-box">💡 {{ r.explanation }}</div>
+        {% endif %}
+    </div>
+    {% endfor %}
+    {% endif %}
+
+    <!-- Correct answers -->
+    {% set correct_items = data.results | selectattr('is_correct', 'equalto', true) | list %}
+    {% if correct_items %}
+    <div class="section-title">✅ Questions You Got Right</div>
+    {% for r in correct_items %}
+    <div class="result-card correct">
+        <span class="result-badge badge-correct">✓ Correct</span>
+        <div class="result-question">{{ r.question }}</div>
+        <div class="options-grid">
+            {% for key, val in r.options.items() %}
+                {% if key == r.correct %}
+                    <div class="opt-row opt-correct"><span class="opt-key">{{ key }}.</span><span>{{ val }}</span><span class="opt-icon">✅</span></div>
+                {% else %}
+                    <div class="opt-row opt-neutral"><span class="opt-key">{{ key }}.</span><span>{{ val }}</span></div>
+                {% endif %}
+            {% endfor %}
+        </div>
+    </div>
+    {% endfor %}
+    {% endif %}
+
+    <div class="action-bar">
+        <a href="/dashboard" class="btn-primary">← Back to Dashboard</a>
+    </div>
+
+</div>
+</body>
+</html>

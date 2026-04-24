@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Quiz - PrepSphere</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+    <style>
+        .quiz-container {
+            max-width: 750px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        .quiz-header {
+            background: #7a5fcf;
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+        }
+
+        .question-card {
+            background: white;
+            padding: 18px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            border-left: 5px solid #7a5fcf;
+        }
+
+        .question-text {
+            font-weight: 600;
+            margin-bottom: 12px;
+        }
+
+        .option {
+            display: block;
+            padding: 10px;
+            border: 1px solid #ddd;
+            border-radius: 8px;
+            margin-bottom: 8px;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .option:hover {
+            background: #f3efff;
+        }
+
+        input[type="radio"] {
+            margin-right: 10px;
+        }
+
+        .submit-btn {
+            background: #7a5fcf;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .submit-btn:hover {
+            background: #5e44b0;
+        }
+
+        .warning {
+            color: red;
+            display: none;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="quiz-container">
+
+    <div class="quiz-header">
+        <h2>Day {{ quiz.day }} Quiz</h2>
+        <p>{{ quiz.day_topic }}</p>
+    </div>
+
+    <!-- IMPORTANT: no JS submit, pure HTML submit -->
+    <form method="POST" action="/quiz/submit" id="quizForm">
+
+        {% for q in quiz.questions %}
+        <div class="question-card">
+
+            <div class="question-text">
+                {{ loop.index }}. {{ q.question }}
+            </div>
+
+            {% set q_index = loop.index0 %}
+
+            {% for key, val in q.options.items() %}
+            <label class="option">
+                <input
+                    type="radio"
+                    name="q{{ q_index }}"
+                    value="{{ key }}"
+                    required
+                >
+                {{ key }}. {{ val }}
+            </label>
+            {% endfor %}
+
+        </div>
+        {% endfor %}
+
+        <button type="submit" class="submit-btn">Submit Quiz</button>
+        <p class="warning" id="warn">Please answer all questions</p>
+
+    </form>
+
+</div>
+
+</body>
+</html>

@@ -22,8 +22,6 @@
             <button type="submit">Login</button>
         </form>
 
-        <!-- FIX 18: Only render error element when there is actually an error -->
-        <!-- Was: always rendered as empty <p>, taking up layout space -->
         {% if error %}
         <p class="error">{{ error }}</p>
         {% endif %}

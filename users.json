@@ -36,5 +36,746 @@
             }
         },
         "progress": {}
+    },
+    "Khyati": {
+        "password": "scrypt:32768:8:1$JKKe5dS08LWuhWsM$ed89f274e7d3f0f188f6a9bacbfd0c2a8f7e28bb23bcbb7b13213e6155597f3f5fdc40a3b406e4358b06321991f6edb5e43adeb87d221ab00bf9a84c51348bd7",
+        "topics": {
+            "css": {
+                "plan": [
+                    {
+                        "day": 1,
+                        "topic": "Introduction to CSS",
+                        "task": "Understand the basics of CSS, its importance, and how it is used to style HTML elements"
+                    },
+                    {
+                        "day": 2,
+                        "topic": "CSS Syntax and Selectors",
+                        "task": "Learn about CSS syntax, selectors, and how to target HTML elements using class, id, and tag names"
+                    },
+                    {
+                        "day": 3,
+                        "topic": "CSS Properties and Values",
+                        "task": "Study different CSS properties such as color, background, font, and how to assign values to them"
+                    },
+                    {
+                        "day": 4,
+                        "topic": "CSS Units and Measurement",
+                        "task": "Understand different units of measurement in CSS such as px, em, rem, and how to use them effectively"
+                    },
+                    {
+                        "day": 5,
+                        "topic": "CSS Box Model",
+                        "task": "Learn about the CSS box model, its components, and how to work with padding, border, and margin"
+                    },
+                    {
+                        "day": 6,
+                        "topic": "CSS Layout and Positioning",
+                        "task": "Study different CSS layout and positioning techniques such as display, float, and positioning properties"
+                    },
+                    {
+                        "day": 7,
+                        "topic": "CSS Flexbox",
+                        "task": "Learn about CSS flexbox, its properties, and how to create flexible and responsive layouts"
+                    },
+                    {
+                        "day": 8,
+                        "topic": "CSS Grid",
+                        "task": "Understand the basics of CSS grid, its properties, and how to create two-dimensional grid-based layouts"
+                    },
+                    {
+                        "day": 9,
+                        "topic": "CSS Media Queries",
+                        "task": "Learn about CSS media queries, how to write them, and how to use them to create responsive designs"
+                    },
+                    {
+                        "day": 10,
+                        "topic": "CSS Preprocessors",
+                        "task": "Study CSS preprocessors such as Sass and Less, and how to use them to write more efficient CSS code"
+                    },
+                    {
+                        "day": 11,
+                        "topic": "CSS Frameworks",
+                        "task": "Learn about popular CSS frameworks such as Bootstrap and Tailwind CSS, and how to use them to speed up development"
+                    },
+                    {
+                        "day": 12,
+                        "topic": "CSS Best Practices",
+                        "task": "Understand CSS best practices such as code organization, naming conventions, and how to write maintainable CSS code"
+                    },
+                    {
+                        "day": 13,
+                        "topic": "CSS Debugging and Troubleshooting",
+                        "task": "Learn about common CSS issues, how to debug them, and how to use developer tools to troubleshoot problems"
+                    },
+                    {
+                        "day": 14,
+                        "topic": "CSS Project",
+                        "task": "Work on a CSS project to apply learned concepts and techniques to a real-world scenario"
+                    },
+                    {
+                        "day": 15,
+                        "topic": "CSS Review and Assessment",
+                        "task": "Review all CSS concepts learned, assess knowledge, and identify areas that need improvement"
+                    }
+                ],
+                "progress": {
+                    "1": true
+                },
+                "quizzes": {
+                    "1": {
+                        "score": 1,
+                        "total": 10,
+                        "results": [
+                            {
+                                "question": "What does CSS stand for?",
+                                "options": {
+                                    "A": "Cascading Style Sheets",
+                                    "B": "Cascading Scripting Sheets",
+                                    "C": "Cascading System Sheets",
+                                    "D": "Cascading Server Sheets"
+                                },
+                                "user_answer": "B",
+                                "correct": "A",
+                                "is_correct": false,
+                                "explanation": "CSS is an abbreviation for Cascading Style Sheets"
+                            },
+                            {
+                                "question": "What is the primary function of CSS?",
+                                "options": {
+                                    "A": "To add interactivity to web pages",
+                                    "B": "To style and layout HTML elements",
+                                    "C": "To create dynamic content",
+                                    "D": "To manage database queries"
+                                },
+                                "user_answer": "D",
+                                "correct": "B",
+                                "is_correct": false,
+                                "explanation": "CSS is used to control the layout and appearance of HTML elements"
+                            },
+                            {
+                                "question": "Which of the following is a benefit of using CSS?",
+                                "options": {
+                                    "A": "It makes web pages load slower",
+                                    "B": "It makes web pages less accessible",
+                                    "C": "It separates presentation from structure",
+                                    "D": "It makes web development more complicated"
+                                },
+                                "user_answer": "B",
+                                "correct": "C",
+                                "is_correct": false,
+                                "explanation": "CSS allows for the separation of presentation and structure, making it easier to maintain and update web pages"
+                            },
+                            {
+                                "question": "How do you link an external CSS file to an HTML document?",
+                                "options": {
+                                    "A": "Using the <script> tag",
+                                    "B": "Using the <style> tag",
+                                    "C": "Using the <link> tag",
+                                    "D": "Using the <img> tag"
+                                },
+                                "user_answer": "B",
+                                "correct": "C",
+                                "is_correct": false,
+                                "explanation": "The <link> tag is used to link an external CSS file to an HTML document"
+                            },
+                            {
+                                "question": "What is the purpose of the <style> tag in HTML?",
+                                "options": {
+                                    "A": "To define a script",
+                                    "B": "To define a style",
+                                    "C": "To define a link",
+                                    "D": "To define an image"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "The <style> tag is used to define a style within an HTML document"
+                            },
+                            {
+                                "question": "Which of the following is a type of CSS selector?",
+                                "options": {
+                                    "A": "Class selector",
+                                    "B": "ID selector",
+                                    "C": "Tag selector",
+                                    "D": "All of the above"
+                                },
+                                "user_answer": "C",
+                                "correct": "D",
+                                "is_correct": false,
+                                "explanation": "There are several types of CSS selectors, including class, ID, and tag selectors"
+                            },
+                            {
+                                "question": "What does the term 'cascading' refer to in CSS?",
+                                "options": {
+                                    "A": "The process of applying styles in a linear fashion",
+                                    "B": "The process of applying styles in a hierarchical fashion",
+                                    "C": "The process of applying styles randomly",
+                                    "D": "The process of applying styles in a circular fashion"
+                                },
+                                "user_answer": "D",
+                                "correct": "B",
+                                "is_correct": false,
+                                "explanation": "The term 'cascading' refers to the hierarchical application of styles in CSS"
+                            },
+                            {
+                                "question": "How do you apply a style to a single HTML element using CSS?",
+                                "options": {
+                                    "A": "Using a class selector",
+                                    "B": "Using an ID selector",
+                                    "C": "Using a tag selector",
+                                    "D": "Using a pseudo-class selector"
+                                },
+                                "user_answer": "C",
+                                "correct": "B",
+                                "is_correct": false,
+                                "explanation": "An ID selector is used to apply a style to a single HTML element"
+                            },
+                            {
+                                "question": "What is the difference between an internal and external CSS style?",
+                                "options": {
+                                    "A": "Internal styles are used for large websites, while external styles are used for small websites",
+                                    "B": "Internal styles are used for small websites, while external styles are used for large websites",
+                                    "C": "Internal styles are defined within an HTML document, while external styles are defined in a separate file",
+                                    "D": "Internal styles are faster, while external styles are slower"
+                                },
+                                "user_answer": "D",
+                                "correct": "C",
+                                "is_correct": false,
+                                "explanation": "Internal styles are defined within an HTML document, while external styles are defined in a separate file"
+                            },
+                            {
+                                "question": "Why is it a good practice to use external CSS styles?",
+                                "options": {
+                                    "A": "Because it makes the HTML document larger",
+                                    "B": "Because it makes the website load slower",
+                                    "C": "Because it separates presentation from structure and makes maintenance easier",
+                                    "D": "Because it is more complicated to implement"
+                                },
+                                "user_answer": "D",
+                                "correct": "C",
+                                "is_correct": false,
+                                "explanation": "Using external CSS styles separates presentation from structure and makes maintenance easier"
+                            }
+                        ]
+                    }
+                }
+            },
+            "html": {
+                "plan": [
+                    {
+                        "day": 1,
+                        "topic": "Introduction to HTML",
+                        "task": "Learn basic HTML tags, attributes and structure, and create a simple web page"
+                    },
+                    {
+                        "day": 2,
+                        "topic": "HTML Elements and Tags",
+                        "task": "Study different types of HTML elements, such as headings, paragraphs, images, and links, and practice creating a web page with these elements"
+                    },
+                    {
+                        "day": 3,
+                        "topic": "HTML Lists, Tables, and Forms",
+                        "task": "Learn how to create ordered and unordered lists, tables, and forms in HTML, and practice building a web page that includes these features"
+                    },
+                    {
+                        "day": 4,
+                        "topic": "HTML Semantic Elements",
+                        "task": "Study HTML semantic elements, such as header, footer, nav, and section, and learn how to use them to create a well-structured web page"
+                    },
+                    {
+                        "day": 5,
+                        "topic": "Practical HTML Project",
+                        "task": "Create a simple web page that incorporates all the HTML concepts learned throughout the week, including basic tags, elements, lists, tables, forms, and semantic elements"
+                    }
+                ],
+                "progress": {
+                    "1": true
+                },
+                "quizzes": {
+                    "1": {
+                        "score": 5,
+                        "total": 10,
+                        "results": [
+                            {
+                                "question": "What is the main purpose of the HTML doctype declaration?",
+                                "options": {
+                                    "A": "To link external stylesheets",
+                                    "B": "To declare the document type and version of HTML",
+                                    "C": "To add interactive elements to a web page",
+                                    "D": "To specify the character encoding of the document"
+                                },
+                                "user_answer": "C",
+                                "correct": "B",
+                                "is_correct": false,
+                                "explanation": "The doctype declaration tells the browser which version of HTML is being used"
+                            },
+                            {
+                                "question": "Which HTML tag is used to define a paragraph of text?",
+                                "options": {
+                                    "A": "h1",
+                                    "B": "p",
+                                    "C": "img",
+                                    "D": "a"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "The p tag is used to define a paragraph of text"
+                            },
+                            {
+                                "question": "What is the purpose of the html tag in an HTML document?",
+                                "options": {
+                                    "A": "To define the document's metadata",
+                                    "B": "To specify the character encoding of the document",
+                                    "C": "To contain all the other HTML elements",
+                                    "D": "To link external scripts"
+                                },
+                                "user_answer": "C",
+                                "correct": "C",
+                                "is_correct": true,
+                                "explanation": "The html tag is the root element of an HTML document and contains all other elements"
+                            },
+                            {
+                                "question": "Which attribute is used to specify the source of an image in HTML?",
+                                "options": {
+                                    "A": "src",
+                                    "B": "alt",
+                                    "C": "title",
+                                    "D": "href"
+                                },
+                                "user_answer": "A",
+                                "correct": "A",
+                                "is_correct": true,
+                                "explanation": "The src attribute specifies the source of an image"
+                            },
+                            {
+                                "question": "What is the function of the head tag in an HTML document?",
+                                "options": {
+                                    "A": "To contain the visible content of the web page",
+                                    "B": "To define the document's metadata",
+                                    "C": "To specify the character encoding of the document",
+                                    "D": "To link external stylesheets and scripts"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "The head tag contains metadata about the document, such as the title and charset"
+                            },
+                            {
+                                "question": "Which HTML tag is used to create a hyperlink?",
+                                "options": {
+                                    "A": "img",
+                                    "B": "p",
+                                    "C": "a",
+                                    "D": "h1"
+                                },
+                                "user_answer": "A",
+                                "correct": "C",
+                                "is_correct": false,
+                                "explanation": "The a tag is used to create a hyperlink"
+                            },
+                            {
+                                "question": "What is the purpose of the title tag in an HTML document?",
+                                "options": {
+                                    "A": "To specify the character encoding of the document",
+                                    "B": "To define the document's metadata",
+                                    "C": "To set the background color of the web page",
+                                    "D": "To define the title of the web page"
+                                },
+                                "user_answer": "B",
+                                "correct": "D",
+                                "is_correct": false,
+                                "explanation": "The title tag defines the title of the web page, which appears in the browser's title bar"
+                            },
+                            {
+                                "question": "Which attribute is used to specify the text to display when an image cannot be loaded?",
+                                "options": {
+                                    "A": "src",
+                                    "B": "alt",
+                                    "C": "title",
+                                    "D": "href"
+                                },
+                                "user_answer": "C",
+                                "correct": "B",
+                                "is_correct": false,
+                                "explanation": "The alt attribute specifies the text to display when an image cannot be loaded"
+                            },
+                            {
+                                "question": "What is the purpose of the body tag in an HTML document?",
+                                "options": {
+                                    "A": "To contain the document's metadata",
+                                    "B": "To specify the character encoding of the document",
+                                    "C": "To contain the visible content of the web page",
+                                    "D": "To link external stylesheets and scripts"
+                                },
+                                "user_answer": "D",
+                                "correct": "C",
+                                "is_correct": false,
+                                "explanation": "The body tag contains the visible content of the web page"
+                            },
+                            {
+                                "question": "Which HTML tag is used to define a heading?",
+                                "options": {
+                                    "A": "p",
+                                    "B": "img",
+                                    "C": "a",
+                                    "D": "h1"
+                                },
+                                "user_answer": "D",
+                                "correct": "D",
+                                "is_correct": true,
+                                "explanation": "The h1 tag is used to define a heading"
+                            }
+                        ]
+                    }
+                }
+            },
+            "python": {
+                "plan": [
+                    {
+                        "day": 1,
+                        "topic": "Introduction to Python",
+                        "task": "Install Python and a code editor, write first Python program"
+                    },
+                    {
+                        "day": 2,
+                        "topic": "Basic Syntax",
+                        "task": "Learn basic syntax, data types, and variables in Python"
+                    },
+                    {
+                        "day": 3,
+                        "topic": "Indentation and Comments",
+                        "task": "Understand indentation and comments in Python, practice using them"
+                    },
+                    {
+                        "day": 4,
+                        "topic": "Basic Operators",
+                        "task": "Learn basic arithmetic, comparison, and logical operators in Python"
+                    },
+                    {
+                        "day": 5,
+                        "topic": "Control Structures",
+                        "task": "Learn if-else statements and for loops in Python"
+                    },
+                    {
+                        "day": 6,
+                        "topic": "Control Structures",
+                        "task": "Practice using if-else statements and for loops in Python"
+                    },
+                    {
+                        "day": 7,
+                        "topic": "Functions",
+                        "task": "Learn how to define and use functions in Python"
+                    },
+                    {
+                        "day": 8,
+                        "topic": "Functions",
+                        "task": "Practice using functions in Python, learn about function arguments"
+                    },
+                    {
+                        "day": 9,
+                        "topic": "Lists",
+                        "task": "Learn about lists in Python, practice using list methods"
+                    },
+                    {
+                        "day": 10,
+                        "topic": "Lists",
+                        "task": "Learn about list slicing, indexing, and manipulating lists in Python"
+                    },
+                    {
+                        "day": 11,
+                        "topic": "Tuples",
+                        "task": "Learn about tuples in Python, practice using tuple methods"
+                    },
+                    {
+                        "day": 12,
+                        "topic": "Dictionaries",
+                        "task": "Learn about dictionaries in Python, practice using dictionary methods"
+                    },
+                    {
+                        "day": 13,
+                        "topic": "Dictionaries",
+                        "task": "Learn about dictionary methods, practice using dictionaries in Python"
+                    },
+                    {
+                        "day": 14,
+                        "topic": "Sets",
+                        "task": "Learn about sets in Python, practice using set methods"
+                    },
+                    {
+                        "day": 15,
+                        "topic": "Sets",
+                        "task": "Practice using sets in Python, learn about set operations"
+                    },
+                    {
+                        "day": 16,
+                        "topic": "File Input/Output",
+                        "task": "Learn about reading and writing files in Python"
+                    },
+                    {
+                        "day": 17,
+                        "topic": "File Input/Output",
+                        "task": "Practice using file input/output in Python, learn about different file modes"
+                    },
+                    {
+                        "day": 18,
+                        "topic": "Exceptions",
+                        "task": "Learn about exceptions in Python, practice using try-except blocks"
+                    },
+                    {
+                        "day": 19,
+                        "topic": "Exceptions",
+                        "task": "Practice handling exceptions in Python, learn about custom exceptions"
+                    },
+                    {
+                        "day": 20,
+                        "topic": "Modules",
+                        "task": "Learn about modules in Python, practice importing modules"
+                    },
+                    {
+                        "day": 21,
+                        "topic": "Modules",
+                        "task": "Learn about popular Python modules, practice using them"
+                    },
+                    {
+                        "day": 22,
+                        "topic": "Object-Oriented Programming",
+                        "task": "Learn about classes and objects in Python"
+                    },
+                    {
+                        "day": 23,
+                        "topic": "Object-Oriented Programming",
+                        "task": "Practice using classes and objects in Python, learn about inheritance"
+                    },
+                    {
+                        "day": 24,
+                        "topic": "Object-Oriented Programming",
+                        "task": "Learn about polymorphism and encapsulation in Python"
+                    },
+                    {
+                        "day": 25,
+                        "topic": "Object-Oriented Programming",
+                        "task": "Practice using object-oriented programming concepts in Python"
+                    },
+                    {
+                        "day": 26,
+                        "topic": "Regular Expressions",
+                        "task": "Learn about regular expressions in Python, practice using them"
+                    },
+                    {
+                        "day": 27,
+                        "topic": "Regular Expressions",
+                        "task": "Practice using regular expressions in Python, learn about pattern matching"
+                    },
+                    {
+                        "day": 28,
+                        "topic": "Web Development",
+                        "task": "Learn about web development frameworks in Python, such as Flask or Django"
+                    },
+                    {
+                        "day": 29,
+                        "topic": "Web Development",
+                        "task": "Practice using a web development framework in Python, learn about routing and templates"
+                    },
+                    {
+                        "day": 30,
+                        "topic": "Web Development",
+                        "task": "Learn about databases and ORM in Python, practice using them"
+                    },
+                    {
+                        "day": 31,
+                        "topic": "Data Analysis",
+                        "task": "Learn about popular data analysis libraries in Python, such as Pandas and NumPy"
+                    },
+                    {
+                        "day": 32,
+                        "topic": "Data Analysis",
+                        "task": "Practice using Pandas and NumPy in Python, learn about data cleaning and visualization"
+                    },
+                    {
+                        "day": 33,
+                        "topic": "Data Analysis",
+                        "task": "Learn about data visualization libraries in Python, such as Matplotlib and Seaborn"
+                    },
+                    {
+                        "day": 34,
+                        "topic": "Machine Learning",
+                        "task": "Learn about machine learning libraries in Python, such as Scikit-learn"
+                    },
+                    {
+                        "day": 35,
+                        "topic": "Machine Learning",
+                        "task": "Practice using Scikit-learn in Python, learn about supervised and unsupervised learning"
+                    },
+                    {
+                        "day": 36,
+                        "topic": "Machine Learning",
+                        "task": "Learn about deep learning libraries in Python, such as TensorFlow or Keras"
+                    },
+                    {
+                        "day": 37,
+                        "topic": "Project Development",
+                        "task": "Start working on a project that integrates concepts learned so far"
+                    },
+                    {
+                        "day": 38,
+                        "topic": "Project Development",
+                        "task": "Continue working on the project, practice using version control systems like Git"
+                    },
+                    {
+                        "day": 39,
+                        "topic": "Project Development",
+                        "task": "Finalize the project, practice using debugging tools in Python"
+                    },
+                    {
+                        "day": 40,
+                        "topic": "Review and Practice",
+                        "task": "Review all concepts learned, practice solving problems and exercises"
+                    }
+                ],
+                "progress": {
+                    "1": true
+                },
+                "quizzes": {
+                    "1": {
+                        "score": 7,
+                        "total": 10,
+                        "results": [
+                            {
+                                "question": "What is the primary purpose of a code editor in Python development?",
+                                "options": {
+                                    "A": "To run Python programs",
+                                    "B": "To write and edit Python code",
+                                    "C": "To debug Python programs",
+                                    "D": "To install Python"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "A code editor is used to write and edit Python code"
+                            },
+                            {
+                                "question": "What is the command to run a Python program from the command line?",
+                                "options": {
+                                    "A": "python3",
+                                    "B": "py",
+                                    "C": "run",
+                                    "D": "execute"
+                                },
+                                "user_answer": "C",
+                                "correct": "A",
+                                "is_correct": false,
+                                "explanation": "The command to run a Python program is python3"
+                            },
+                            {
+                                "question": "What is the extension of a Python file?",
+                                "options": {
+                                    "A": ".java",
+                                    "B": ".py",
+                                    "C": ".cpp",
+                                    "D": ".js"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "Python files have a .py extension"
+                            },
+                            {
+                                "question": "What is the first step in writing a Python program?",
+                                "options": {
+                                    "A": "Running the program",
+                                    "B": "Writing the code",
+                                    "C": "Installing Python",
+                                    "D": "Debugging the program"
+                                },
+                                "user_answer": "C",
+                                "correct": "C",
+                                "is_correct": true,
+                                "explanation": "Installing Python is the first step in writing a Python program"
+                            },
+                            {
+                                "question": "What is a popular code editor for Python development?",
+                                "options": {
+                                    "A": "Visual Studio",
+                                    "B": "Sublime Text",
+                                    "C": "Notepad",
+                                    "D": "All of the above"
+                                },
+                                "user_answer": "A",
+                                "correct": "D",
+                                "is_correct": false,
+                                "explanation": "All of the above are popular code editors for Python development"
+                            },
+                            {
+                                "question": "How do you print output to the screen in Python?",
+                                "options": {
+                                    "A": "Using the input() function",
+                                    "B": "Using the print() function",
+                                    "C": "Using the run() function",
+                                    "D": "Using the debug() function"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "The print() function is used to print output to the screen"
+                            },
+                            {
+                                "question": "What is the purpose of the print() function in Python?",
+                                "options": {
+                                    "A": "To get user input",
+                                    "B": "To print output to the screen",
+                                    "C": "To run a Python program",
+                                    "D": "To install Python"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "The print() function is used to print output to the screen"
+                            },
+                            {
+                                "question": "How do you write a comment in Python?",
+                                "options": {
+                                    "A": "Using a semicolon",
+                                    "B": "Using a hash symbol",
+                                    "C": "Using a forward slash",
+                                    "D": "Using a period"
+                                },
+                                "user_answer": "B",
+                                "correct": "B",
+                                "is_correct": true,
+                                "explanation": "A hash symbol is used to write a comment in Python"
+                            },
+                            {
+                                "question": "What is the name of the official Python installer for Windows?",
+                                "options": {
+                                    "A": "Python Installer",
+                                    "B": "Python Setup",
+                                    "C": "Python Download",
+                                    "D": "Python Windows Installer"
+                                },
+                                "user_answer": "D",
+                                "correct": "B",
+                                "is_correct": false,
+                                "explanation": "The official Python installer for Windows is called Python Setup"
+                            },
+                            {
+                                "question": "Why is it important to save your Python program before running it?",
+                                "options": {
+                                    "A": "So you can run it multiple times",
+                                    "B": "So you can edit it later",
+                                    "C": "So you can share it with others",
+                                    "D": "All of the above"
+                                },
+                                "user_answer": "D",
+                                "correct": "D",
+                                "is_correct": true,
+                                "explanation": "Saving your Python program is important for all of the above reasons"
+                            }
+                        ]
+                    }
+                }
+            }
+        },
+        "progress": {}
     }
 }
